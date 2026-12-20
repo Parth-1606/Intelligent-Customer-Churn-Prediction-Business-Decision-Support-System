@@ -1,0 +1,312 @@
+{
+  "best_model": "Gradient Boosting",
+  "dataset_rows": 7043,
+  "train_rows": 5634,
+  "test_rows": 1409,
+  "positive_rate": 0.2654,
+  "numeric_features": [
+    "tenure",
+    "MonthlyCharges",
+    "TotalCharges",
+    "AvgMonthlySpend",
+    "NumAddOnServices"
+  ],
+  "categorical_features": [
+    "gender",
+    "SeniorCitizen",
+    "Partner",
+    "Dependents",
+    "PhoneService",
+    "MultipleLines",
+    "InternetService",
+    "OnlineSecurity",
+    "OnlineBackup",
+    "DeviceProtection",
+    "TechSupport",
+    "StreamingTV",
+    "StreamingMovies",
+    "Contract",
+    "PaperlessBilling",
+    "PaymentMethod",
+    "HasAutoPay",
+    "TenureGroup"
+  ],
+  "categorical_options": {
+    "gender": [
+      "Female",
+      "Male"
+    ],
+    "SeniorCitizen": [
+      "No",
+      "Yes"
+    ],
+    "Partner": [
+      "No",
+      "Yes"
+    ],
+    "Dependents": [
+      "No",
+      "Yes"
+    ],
+    "PhoneService": [
+      "No",
+      "Yes"
+    ],
+    "MultipleLines": [
+      "No",
+      "No phone service",
+      "Yes"
+    ],
+    "InternetService": [
+      "DSL",
+      "Fiber optic",
+      "No"
+    ],
+    "OnlineSecurity": [
+      "No",
+      "No internet service",
+      "Yes"
+    ],
+    "OnlineBackup": [
+      "No",
+      "No internet service",
+      "Yes"
+    ],
+    "DeviceProtection": [
+      "No",
+      "No internet service",
+      "Yes"
+    ],
+    "TechSupport": [
+      "No",
+      "No internet service",
+      "Yes"
+    ],
+    "StreamingTV": [
+      "No",
+      "No internet service",
+      "Yes"
+    ],
+    "StreamingMovies": [
+      "No",
+      "No internet service",
+      "Yes"
+    ],
+    "Contract": [
+      "Month-to-month",
+      "One year",
+      "Two year"
+    ],
+    "PaperlessBilling": [
+      "No",
+      "Yes"
+    ],
+    "PaymentMethod": [
+      "Bank transfer (automatic)",
+      "Credit card (automatic)",
+      "Electronic check",
+      "Mailed check"
+    ],
+    "HasAutoPay": [
+      "No",
+      "Yes"
+    ],
+    "TenureGroup": [
+      "0-12m",
+      "13-24m",
+      "25-48m",
+      "49-72m"
+    ]
+  },
+  "model_comparison": [
+    {
+      "model": "Gradient Boosting",
+      "cv_roc_auc_mean": 0.8491,
+      "cv_roc_auc_std": 0.0113,
+      "train_roc_auc": 0.8857,
+      "test_roc_auc": 0.8444,
+      "overfit_gap": 0.0413,
+      "test_accuracy": 0.7999,
+      "test_precision": 0.6597,
+      "test_recall": 0.508,
+      "test_f1": 0.574,
+      "confusion_matrix": {
+        "tn": 937,
+        "fp": 98,
+        "fn": 184,
+        "tp": 190
+      }
+    },
+    {
+      "model": "Logistic Regression",
+      "cv_roc_auc_mean": 0.8457,
+      "cv_roc_auc_std": 0.0112,
+      "train_roc_auc": 0.8504,
+      "test_roc_auc": 0.842,
+      "overfit_gap": 0.0084,
+      "test_accuracy": 0.7331,
+      "test_precision": 0.4983,
+      "test_recall": 0.7914,
+      "test_f1": 0.6116,
+      "confusion_matrix": {
+        "tn": 737,
+        "fp": 298,
+        "fn": 78,
+        "tp": 296
+      }
+    },
+    {
+      "model": "Random Forest",
+      "cv_roc_auc_mean": 0.8461,
+      "cv_roc_auc_std": 0.01,
+      "train_roc_auc": 0.9225,
+      "test_roc_auc": 0.841,
+      "overfit_gap": 0.0815,
+      "test_accuracy": 0.7601,
+      "test_precision": 0.5327,
+      "test_recall": 0.7834,
+      "test_f1": 0.6342,
+      "confusion_matrix": {
+        "tn": 778,
+        "fp": 257,
+        "fn": 81,
+        "tp": 293
+      }
+    },
+    {
+      "model": "Decision Tree",
+      "cv_roc_auc_mean": 0.8267,
+      "cv_roc_auc_std": 0.0086,
+      "train_roc_auc": 0.865,
+      "test_roc_auc": 0.828,
+      "overfit_gap": 0.037,
+      "test_accuracy": 0.7303,
+      "test_precision": 0.495,
+      "test_recall": 0.7914,
+      "test_f1": 0.6091,
+      "confusion_matrix": {
+        "tn": 733,
+        "fp": 302,
+        "fn": 78,
+        "tp": 296
+      }
+    }
+  ],
+  "feature_importances": [
+    {
+      "feature": "Contract",
+      "importance_mean": 0.06564,
+      "importance_std": 0.00564
+    },
+    {
+      "feature": "tenure",
+      "importance_mean": 0.03017,
+      "importance_std": 0.00234
+    },
+    {
+      "feature": "TotalCharges",
+      "importance_mean": 0.01418,
+      "importance_std": 0.0032
+    },
+    {
+      "feature": "OnlineSecurity",
+      "importance_mean": 0.00898,
+      "importance_std": 0.00163
+    },
+    {
+      "feature": "InternetService",
+      "importance_mean": 0.00688,
+      "importance_std": 0.00386
+    },
+    {
+      "feature": "MonthlyCharges",
+      "importance_mean": 0.00668,
+      "importance_std": 0.003
+    },
+    {
+      "feature": "TechSupport",
+      "importance_mean": 0.00424,
+      "importance_std": 0.00136
+    },
+    {
+      "feature": "PaperlessBilling",
+      "importance_mean": 0.00302,
+      "importance_std": 0.00156
+    },
+    {
+      "feature": "NumAddOnServices",
+      "importance_mean": 0.00282,
+      "importance_std": 0.00079
+    },
+    {
+      "feature": "PaymentMethod",
+      "importance_mean": 0.00246,
+      "importance_std": 0.00135
+    },
+    {
+      "feature": "AvgMonthlySpend",
+      "importance_mean": 0.00231,
+      "importance_std": 0.00176
+    },
+    {
+      "feature": "MultipleLines",
+      "importance_mean": 0.00193,
+      "importance_std": 0.00205
+    },
+    {
+      "feature": "SeniorCitizen",
+      "importance_mean": 0.00176,
+      "importance_std": 0.00061
+    },
+    {
+      "feature": "StreamingMovies",
+      "importance_mean": 0.00085,
+      "importance_std": 0.00034
+    },
+    {
+      "feature": "StreamingTV",
+      "importance_mean": 0.00071,
+      "importance_std": 0.00053
+    },
+    {
+      "feature": "PhoneService",
+      "importance_mean": 0.00036,
+      "importance_std": 0.00039
+    },
+    {
+      "feature": "TenureGroup",
+      "importance_mean": 0.00026,
+      "importance_std": 0.00016
+    },
+    {
+      "feature": "Dependents",
+      "importance_mean": 0.00022,
+      "importance_std": 0.0003
+    },
+    {
+      "feature": "OnlineBackup",
+      "importance_mean": 6e-05,
+      "importance_std": 0.00124
+    },
+    {
+      "feature": "Partner",
+      "importance_mean": 5e-05,
+      "importance_std": 0.00015
+    },
+    {
+      "feature": "HasAutoPay",
+      "importance_mean": -0.0,
+      "importance_std": 0.00016
+    },
+    {
+      "feature": "gender",
+      "importance_mean": -0.00022,
+      "importance_std": 0.0004
+    },
+    {
+      "feature": "DeviceProtection",
+      "importance_mean": -0.00064,
+      "importance_std": 0.00027
+    }
+  ]
+}
